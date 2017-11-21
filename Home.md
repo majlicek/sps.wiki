@@ -3,6 +3,8 @@
 # O php:
 * (Personal Home Page)
 * server-side skriptovací jazyk
+
+![](https://www.webpagefx.com/blog/images/assets/images.sixrevisions.com/2010/08/31-02_php_scheme.png)
 * najskôr ako procedurálny programovací jazyk ktorý vychádzal hlavne z C, Pearl
 * špeciálne navrhnutý na tvorbu web stránok bežiacich na webovom serveri
 * mnoho dostupných frameworkov pre rýchlejší vývoj aplikácií
@@ -78,3 +80,41 @@ if ($b < 0) {
 
 ## Switch a cykly
 podobne ako v Jave
+
+## Trieda
+```php
+<?php
+class Items{
+	//data members
+	private $filearray = array();
+//////////////////////////////////////////////////////////////////
+//constructor
+/////////////////////////////////////////////////////////////////
+  public function __construct(){
+	}
+//////////////////////////////////////////////////////////////////
+//destructor
+//////////////////////////////////////////////////////////////////
+	public function __destruct(){
+		unset($this->filearray);
+	}
+//////////////////////////////////////////////////////////////////
+//public fuctions
+//////////////////////////////////////////////////////////////////
+	public function indexOrder(){
+		sort($this->filearray);
+	}
+//////////////////////////////////////////////////////////////////
+//private functions
+/////////////////////////////////////////////////////////////////
+	private function createItem($item){
+	}
+}//end class	
+?>
+```
+#Úlohy
+##
+##
+##
+##
+
