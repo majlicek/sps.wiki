@@ -112,10 +112,14 @@ class Items{
 }//end class	
 ?>
 ```
+
+# AJAX
+![AJAX](https://www.w3schools.com/php/ajax.gif)
+
 # Úlohy
-1. Upravte 
-1. 
-1. 
-1. 
-1. 
+1. Upravte [Zadanie 1](https://github.com/majlicek/sps/blob/master/zadanie1.php) tak aby po označení čísla 1 sa zobrazilo phpinfo()
+1. Ošetrite vstupy na [Zadanie 2](https://github.com/majlicek/sps/blob/master/zadanie2.php) tak aby sa odosielalo len meno s minimálne 5 znakmi, heslá sa zhodovali a zadaný mail bol v správnom tvare (filter_var). A informuje o zlom vyplnení.
+1. Vytvorte navrh.php triedu ktorá bude ponúkať možnosti [mien](https://gist.github.com/subodhghulaxe/8148971) na doplnenie mena volané cez AJAX (stristr) v [prihlasovacom formuláry](https://github.com/majlicek/sps/blob/master/zadanie2.php).
+1. Máte vytvoreného [klienta](https://github.com/majlicek/sps/blob/master/client.php) ktorý spracúva JSON z api.php. Vytvorte api.php ktoré bude spravovať klienta.
+1. Spojiť úlohu 2 a 4 s databázou.
 
