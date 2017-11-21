@@ -112,9 +112,10 @@ class Items{
 }//end class	
 ?>
 ```
-#Úlohy
-##
-##
-##
-##
+# Úlohy
+1. Upravte 
+1. 
+1. 
+1. 
+1. 
 
