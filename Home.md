@@ -26,11 +26,44 @@
   * Deklarácia typu vo funkciách
   * Deklarácia návratového typu vo funkciách
   * Spájanie Null operátora
+  ```php
+  <?php 
+  $username = $_GET['user'] ?? $_POST['user'] ?? 'nobody';
+  ?>
+  ```
+  *  Spaceship operator
+  ```php
+  <?php
+  // Integers
+  echo 1 <=> 1; // 0
+  echo 1 <=> 2; // -1
+  echo 2 <=> 1; // 1
+
+  // Floats
+  echo 1.5 <=> 1.5; // 0
+  echo 1.5 <=> 2.5; // -1
+  echo 2.5 <=> 1.5; // 1
+ 
+  // Strings
+  echo "a" <=> "a"; // 0
+  echo "a" <=> "b"; // -1
+  echo "b" <=> "a"; // 1
+  ?>
+  ```
+  * Anonymné triedy a iné
+
+# Syntax 
+PHP spracuje len kód vo vnútri tagoch ```<?php``` a ```?>``` poprípade ```<script language="php">``` a ```</script>```, takisto skrátená forma ```<?```, alebo ```<?=``` (na výpis reťazca, alebo premennej) a ```?>``` avšak skrátené tagy sa neporúčajú hlavne kvôli prenositeľnosti kedže môžu byť zakázané v ```php.ini```
+Premenné začínajú symbolom ```$``` a nemusia mať dopredu definovaný typ.
 ```php
-<?php 
-$username = $_GET['user'] ?? $_POST['user'] ?? 'nobody';
-?>
+$a = 1;            // $a je celé číslo
+$b = 1.0;          // $b je desatinné číslo
+$c = $a + $b;      #  $c je desatinné číslo (2.0)
+$d = $c + "6th";   #  $d je desatinné číslo (8.0)
 ```
+
+
+
 
 
 
