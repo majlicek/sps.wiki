@@ -121,5 +121,5 @@ class Items{
 1. Ošetrite vstupy na [Zadanie 2](https://github.com/majlicek/sps/blob/master/zadanie2.php) tak aby sa odosielalo len meno s minimálne 5 znakmi, heslá sa zhodovali a zadaný mail bol v správnom tvare (filter_var). A informuje o zlom vyplnení.
 1. Vytvorte navrh.php triedu ktorá bude ponúkať možnosti [mien](https://gist.github.com/subodhghulaxe/8148971) na doplnenie mena volané cez AJAX (stristr) v [prihlasovacom formuláry](https://github.com/majlicek/sps/blob/master/zadanie3.php).
 1. Máte vytvoreného [klienta](https://github.com/majlicek/sps/blob/master/client.php) ktorý spracúva JSON z api.php. Vytvorte api.php ktoré bude spravovať klienta.
-1. Spojiť úlohu 2 a 4 s databázou.
+1. ~~Spojiť úlohu 2 a 4 s databázou.~~
 
