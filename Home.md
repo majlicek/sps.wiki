@@ -55,27 +55,26 @@
 # Syntax 
 PHP spracuje len kód vo vnútri tagoch ```<?php``` a ```?>``` poprípade ```<script language="php">``` a ```</script>```, takisto skrátená forma ```<?```, alebo ```<?=``` (na výpis reťazca, alebo premennej) a ```?>``` avšak skrátené tagy sa neporúčajú hlavne kvôli prenositeľnosti kedže môžu byť zakázané v ```php.ini```
 Premenné začínajú symbolom ```$``` a nemusia mať dopredu definovaný typ.
+## Premenné
 ```php
+echo "Hello world";
 $a = 1;            // $a je celé číslo
 $b = 1.0;          // $b je desatinné číslo
 $c = $a + $b;      #  $c je desatinné číslo (2.0)
 $d = $c + "6th";   #  $d je desatinné číslo (8.0)
 ```
 
-
-
-
-
-
-
-
-
+## Vetvenie
 ```php
-<?php 
-echo "ahoj";
-asd = 5;
-for i=1; i<10; i++ {
- echo "volam sa Igor a : $asd"
+$b = 5;
+if ($b < 0) {
+    echo "záporne";
+} elseif ($b > 0) {
+    echo "kladné";
+} else{
+    echo "nula";
 }
-?>
 ```
+
+## Switch a cykly
+podobne ako v Jave
